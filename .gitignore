@@ -1,0 +1,506 @@
+# ============================================================================
+# .gitignore pour Projet COVID-19 Risk Predictor
+# ============================================================================
+
+# ============================================================================
+# PYTHON
+# ============================================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# pdm
+.pdm.toml
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# ============================================================================
+# DONNÉES & MODÈLES
+# ============================================================================
+
+# Datasets volumineux (à ne pas pusher sur GitHub)
+data/*.csv
+data/*.xlsx
+data/*.json
+data/*.parquet
+!data/.gitkeep
+
+# Modèles entraînés (trop lourds pour GitHub)
+# Décommenter si modèles < 100 MB
+# model/*.pkl
+# model/*.h5
+# model/*.joblib
+# model/*.pt
+# model/*.pth
+!model/.gitkeep
+
+# Fichiers temporaires de données
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Fichiers de cache de données
+*.cache
+*.pkl.cache
+
+# ============================================================================
+# MACHINE LEARNING / DATA SCIENCE
+# ============================================================================
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# TensorBoard
+runs/
+logs/
+tensorboard/
+
+# Weights & Biases
+wandb/
+
+# DVC (Data Version Control)
+.dvc/
+*.dvc
+
+# Saved models
+saved_models/
+checkpoints/
+*.ckpt
+
+# Feature stores
+features/
+*.feather
+
+# Experiment tracking
+experiments/
+results/
+
+# ============================================================================
+# JUPYTER NOTEBOOK
+# ============================================================================
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Jupyter Notebook metadata
+*.ipynb_meta
+
+# ============================================================================
+# STREAMLIT
+# ============================================================================
+
+# Streamlit cache
+.streamlit/
+*.streamlit/
+
+# Streamlit secrets (IMPORTANT - ne jamais pusher!)
+secrets.toml
+.streamlit/secrets.toml
+
+# ============================================================================
+# IDE / ÉDITEURS
+# ============================================================================
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+.history/
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Eclipse
+.project
+.pydevproject
+.settings/
+
+# Spyder
+.spyderproject
+.spyproject
+
+# Atom
+.atom/
+
+# ============================================================================
+# SYSTÈMES D'EXPLOITATION
+# ============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================================================================
+# DÉPLOIEMENT
+# ============================================================================
+
+# Docker
+*.dockerignore
+docker-compose.override.yml
+.docker/
+
+# Heroku
+.heroku/
+
+# AWS
+.aws/
+*.pem
+
+# Azure
+.azure/
+
+# GCP
+.gcp/
+*.json
+
+# Kubernetes
+*.kubeconfig
+
+# ============================================================================
+# DOCUMENTATION
+# ============================================================================
+
+# Documentation build
+docs/_build/
+docs/_static/
+docs/_templates/
+
+# Sphinx
+sphinx-build/
+
+# ============================================================================
+# TESTS
+# ============================================================================
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# Test databases
+test.db
+test.sqlite
+
+# Test outputs
+test_output/
+test_results/
+
+# ============================================================================
+# FICHIERS TEMPORAIRES
+# ============================================================================
+
+# Fichiers temporaires généraux
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*~
+
+# Fichiers de sauvegarde
+*.backup
+*.old
+
+# Fichiers de verrouillage
+*.lock
+
+# ============================================================================
+# SÉCURITÉ & CREDENTIALS
+# ============================================================================
+
+# Clés API et secrets (CRITIQUE!)
+*.key
+*.pem
+*.cert
+*.crt
+*.p12
+*.pfx
+secrets/
+credentials/
+.credentials/
+config/secrets.json
+api_keys.txt
+
+# Variables d'environnement
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+.envrc
+
+# Tokens
+*.token
+.token
+
+# Passwords
+passwords.txt
+*.pwd
+
+# ============================================================================
+# PERFORMANCES & PROFILING
+# ============================================================================
+
+# Profiling
+*.prof
+*.lprof
+*.pstats
+
+# Memory profiling
+*.mprof
+
+# ============================================================================
+# ASSETS OPTIONNELS
+# ============================================================================
+
+# Images volumineuses (si non utilisées)
+# assets/large_images/
+# assets/*.psd
+# assets/*.ai
+
+# Vidéos
+*.mp4
+*.avi
+*.mov
+
+# ============================================================================
+# PROJET SPÉCIFIQUE
+# ============================================================================
+
+# Notebooks brouillons
+notebooks/draft/
+notebooks/old/
+notebooks/*_backup.ipynb
+
+# Rapports temporaires
+reports/temp/
+reports/draft/
+
+# Résultats d'expériences anciennes
+experiments/old/
+experiments/archive/
+
+# Données d'entraînement locales (si différentes de data/)
+training_data/
+local_data/
+
+# Outputs de modèles (fichiers lourds)
+outputs/
+predictions/
+model_outputs/
+
+# ============================================================================
+# FICHIERS À GARDER
+# ============================================================================
+
+# Fichiers README dans dossiers vides (pour Git)
+!.gitkeep
+!README.md
+!LICENSE
+
+# Modèles légers (si < 100 MB, décommenter pour inclure)
+# !model/best_model_SVM.pkl
+# !model/scaler.pkl
+
+# Dataset échantillonné (si < 25 MB)
+# !data/sample_data.csv
+
+# ============================================================================
+# NOTES
+# ============================================================================
+
+# Ce .gitignore est optimisé pour:
+# - Projets Python Data Science
+# - Applications Streamlit
+# - Machine Learning avec Scikit-learn
+# - Déploiement multi-plateformes
+#
+# Personnalisation:
+# - Décommenter les lignes selon vos besoins
+# - Ajouter vos patterns spécifiques en fin de fichier
+# - Toujours tester avec: git status
+#
+# Sécurité:
+# ⚠️ NE JAMAIS pusher:
+#   - Données sensibles (PII, HIPAA)
+#   - Credentials (API keys, passwords)
+#   - Datasets volumineux (> 100 MB)
+#   - Modèles lourds (> 100 MB) → utiliser Git LFS ou cloud storage
+#
+# ============================================================================
